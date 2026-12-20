@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="84" viewBox="0 0 800 84" shape-rendering="crispEdges">
+  <style>
+    .f1 { font-family: 'SFMono-Regular', 'JetBrains Mono', 'Menlo', 'Consolas', monospace; font-size: 12.5px; font-weight: 700; letter-spacing: 1.8px; }
+    .f2 { font-family: 'SFMono-Regular', 'JetBrains Mono', 'Menlo', 'Consolas', monospace; font-size: 11px; font-weight: 600; letter-spacing: 1.2px; }
+    .pulse { animation: blink 1.8s steps(2) infinite; }
+    @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0.4; } }
+  </style>
+  <rect x="4" y="4" width="792" height="76" fill="#181825" />
+  <rect x="8" y="4" width="784" height="4" fill="#45475a" />
+  <rect x="8" y="76" width="784" height="4" fill="#45475a" />
+  <rect x="4" y="8" width="4" height="68" fill="#45475a" />
+  <rect x="792" y="8" width="4" height="68" fill="#45475a" />
+  <rect x="8" y="8" width="8" height="4" fill="#89dceb" />
+  <rect x="8" y="8" width="4" height="8" fill="#89dceb" />
+  <rect x="784" y="8" width="8" height="4" fill="#89dceb" />
+  <rect x="788" y="8" width="4" height="8" fill="#89dceb" />
+  <rect x="8" y="72" width="8" height="4" fill="#cba6f7" />
+  <rect x="784" y="72" width="8" height="4" fill="#cba6f7" />
+  <rect x="31" y="31" width="3" height="3" fill="#f38ba8" />
+<rect x="34" y="31" width="3" height="3" fill="#f38ba8" />
+<rect x="40" y="31" width="3" height="3" fill="#f38ba8" />
+<rect x="43" y="31" width="3" height="3" fill="#f38ba8" />
+<rect x="28" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="31" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="34" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="37" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="40" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="43" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="46" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="28" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="31" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="34" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="37" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="40" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="43" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="46" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="31" y="40" width="3" height="3" fill="#f38ba8" />
+<rect x="34" y="40" width="3" height="3" fill="#f38ba8" />
+<rect x="37" y="40" width="3" height="3" fill="#f38ba8" />
+<rect x="40" y="40" width="3" height="3" fill="#f38ba8" />
+<rect x="43" y="40" width="3" height="3" fill="#f38ba8" />
+<rect x="34" y="43" width="3" height="3" fill="#f38ba8" />
+<rect x="37" y="43" width="3" height="3" fill="#f38ba8" />
+<rect x="40" y="43" width="3" height="3" fill="#f38ba8" />
+<rect x="37" y="46" width="3" height="3" fill="#f38ba8" />
+  <rect x="754" y="31" width="3" height="3" fill="#f38ba8" />
+<rect x="757" y="31" width="3" height="3" fill="#f38ba8" />
+<rect x="763" y="31" width="3" height="3" fill="#f38ba8" />
+<rect x="766" y="31" width="3" height="3" fill="#f38ba8" />
+<rect x="751" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="754" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="757" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="760" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="763" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="766" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="769" y="34" width="3" height="3" fill="#f38ba8" />
+<rect x="751" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="754" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="757" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="760" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="763" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="766" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="769" y="37" width="3" height="3" fill="#f38ba8" />
+<rect x="754" y="40" width="3" height="3" fill="#f38ba8" />
+<rect x="757" y="40" width="3" height="3" fill="#f38ba8" />
+<rect x="760" y="40" width="3" height="3" fill="#f38ba8" />
+<rect x="763" y="40" width="3" height="3" fill="#f38ba8" />
+<rect x="766" y="40" width="3" height="3" fill="#f38ba8" />
+<rect x="757" y="43" width="3" height="3" fill="#f38ba8" />
+<rect x="760" y="43" width="3" height="3" fill="#f38ba8" />
+<rect x="763" y="43" width="3" height="3" fill="#f38ba8" />
+<rect x="760" y="46" width="3" height="3" fill="#f38ba8" />
+  <text x="400" y="36" text-anchor="middle" fill="#f9e2af" class="f1 pulse">PRESS START TO EXPLORE · INSERT COIN TO COLLABORATE</text>
+  <text x="400" y="58" text-anchor="middle" fill="#9399b2" class="f2">DHUNA-PIXEL  //  BUILDING RESILIENT SOFTWARE — ONLINE &amp; OFF</text>
+</svg>
