@@ -14,8 +14,8 @@
   <img src="https://img.shields.io/badge/REPOS-DHUNA--PIXEL-cba6f7?style=for-the-badge&labelColor=1e1e2e&logo=github&logoColor=cdd6f4" alt="GitHub Repositories" />
 </a>
 &nbsp;
-<a href="https://student-task-manager-lilac.vercel.app">
-  <img src="https://img.shields.io/badge/PLAY_DEMO-TASK_MANAGER-a6e3a1?style=for-the-badge&labelColor=1e1e2e&logo=vercel&logoColor=a6e3a1" alt="Live Demo" />
+<a href="https://github.com/Dhuna-pixel/FareShare">
+  <img src="https://img.shields.io/badge/NEW_DROP-FARESHARE-a6e3a1?style=for-the-badge&labelColor=1e1e2e&logo=android&logoColor=a6e3a1" alt="Latest Project: FareShare" />
 </a>
 
 </div>
@@ -27,7 +27,8 @@
 ```ini
 [ PLAYER 1 // DHUNA-PIXEL ]
 CLASS         = Android Systems & Full-Stack Builder
-LOADOUT       = Kotlin · Jetpack Compose · Node.js · C++ · MongoDB
+LOADOUT       = Kotlin · Jetpack Compose · SQLite · Node.js · C++
+LATEST_DROP   = FareShare — offline shared-commute turn tracker & fare stacks
 FLAGSHIP      = MeshLink — offline BLE + AODV encrypted mesh messenger
 DSA_ARENA     = leetcode.com/u/9pKhEKEH34 (C++)
 CURRENT_QUEST = Shipping resilient offline-first apps & leveling up algorithms
@@ -43,7 +44,29 @@ CURRENT_QUEST = Shipping resilient offline-first apps & leveling up algorithms
   <tr>
     <td colspan="2" width="100%">
       <h3>
-        <a href="https://github.com/Dhuna-pixel/MeshLink">STAGE 01 · MeshLink</a>
+        <a href="https://github.com/Dhuna-pixel/FareShare">STAGE 01 · FareShare</a>
+        &nbsp;
+        <img src="https://img.shields.io/badge/NEW-LATEST_RELEASE-a6e3a1?style=flat-square&labelColor=1e1e2e" alt="Latest Release" align="center" />
+      </h3>
+      <p><strong>Offline-first Android app for shared commutes</strong> that keeps turn-based fare paying fair and tracks your true monthly travel spend across shared &amp; solo rides.</p>
+      <ul>
+        <li><strong>Smart Turn Tracker:</strong> Next-payer engine weighs rides joined since last paying, unpaid streaks, and overall pay-to-join fairness.</li>
+        <li><strong>3D Fare Stacks:</strong> Custom Compose <code>Canvas</code> isometric coin towers over a rolling 30-ride window, with leader crowns and grouped occasional riders.</li>
+        <li><strong>1-Tap Logging &amp; Spend:</strong> Fare presets, auto daily-buddy selection, per-rider color coding, and Shared + Solo monthly expenditure breakdowns.</li>
+        <li><strong>Native &amp; Offline:</strong> SQLite with ACID transactions, unidirectional data flow, unit-tested domain engine, plus light &amp; dark transit-doodle themes.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Dhuna-pixel/FareShare"><strong>Source &amp; Screenshots</strong></a>
+      </p>
+      <p>
+        <code>Kotlin</code> &nbsp;<code>Jetpack Compose</code> &nbsp;<code>Material 3</code> &nbsp;<code>SQLite</code> &nbsp;<code>Coroutines / StateFlow</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/Dhuna-pixel/MeshLink">STAGE 02 · MeshLink</a>
         &nbsp;
         <img src="https://img.shields.io/badge/ANDROID_RELEASE-CLEARED-a6e3a1?style=flat-square&labelColor=1e1e2e" alt="Android Release Cleared" align="center" />
       </h3>
@@ -57,11 +80,9 @@ CURRENT_QUEST = Shipping resilient offline-first apps & leveling up algorithms
         <code>Kotlin</code> &nbsp;<code>Jetpack Compose</code> &nbsp;<code>BLE GATT</code> &nbsp;<code>AODV</code> &nbsp;<code>TLS / E2EE</code> &nbsp;<code>CameraX</code>
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>
-        <a href="https://github.com/Dhuna-pixel/RuralLens">STAGE 02 · RuralLens</a>
+        <a href="https://github.com/Dhuna-pixel/RuralLens">STAGE 03 · RuralLens</a>
         &nbsp;
         <img src="https://img.shields.io/badge/EVENT-EXATHON-fab387?style=flat-square&labelColor=1e1e2e" alt="Exathon Build" align="center" />
       </h3>
@@ -77,26 +98,6 @@ CURRENT_QUEST = Shipping resilient offline-first apps & leveling up algorithms
       </p>
       <p>
         <code>JavaScript</code> &nbsp;<code>Node.js</code> &nbsp;<code>Python</code> &nbsp;<code>SQL / Exasol</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/Dhuna-pixel/student-task-manager">STAGE 03 · Student Task Manager</a>
-        &nbsp;
-        <img src="https://img.shields.io/badge/STATUS-LIVE-89dceb?style=flat-square&labelColor=1e1e2e" alt="Live App" align="center" />
-      </h3>
-      <p><strong>Cloud-hosted academic task tracker</strong> for organizing coursework by deadline, priority, and workflow state.</p>
-      <ul>
-        <li>Full RESTful CRUD API built with Express.js and Mongoose backed by MongoDB Atlas.</li>
-        <li>Priority tagging (Low / Medium / High), deadline tracking, and live status management.</li>
-        <li>Decoupled cloud deployment across Vercel (frontend) and Render (backend API).</li>
-      </ul>
-      <p>
-        <a href="https://student-task-manager-lilac.vercel.app"><strong>Live Demo</strong></a> &nbsp;·&nbsp;
-        <a href="https://github.com/Dhuna-pixel/student-task-manager"><strong>Source</strong></a>
-      </p>
-      <p>
-        <code>JavaScript</code> &nbsp;<code>Express.js</code> &nbsp;<code>MongoDB Atlas</code> &nbsp;<code>Vercel</code>
       </p>
     </td>
   </tr>
@@ -141,15 +142,13 @@ CURRENT_QUEST = Shipping resilient offline-first apps & leveling up algorithms
 <!-- Mobile & Systems -->
 <img src="https://img.shields.io/badge/Android-1e1e2e?style=flat-square&logo=android&logoColor=a6e3a1" alt="Android" />
 <img src="https://img.shields.io/badge/Jetpack_Compose-1e1e2e?style=flat-square&logo=jetpackcompose&logoColor=89dceb" alt="Jetpack Compose" />
+<img src="https://img.shields.io/badge/SQLite-1e1e2e?style=flat-square&logo=sqlite&logoColor=89b4fa" alt="SQLite" />
 <img src="https://img.shields.io/badge/BLE_%2F_AODV_Mesh-1e1e2e?style=flat-square&logo=bluetooth&logoColor=89b4fa" alt="BLE / AODV Mesh" />
 <img src="https://img.shields.io/badge/E2EE_%2F_AES--256--GCM-1e1e2e?style=flat-square&logo=letsencrypt&logoColor=a6e3a1" alt="E2EE" />
 
 <!-- Web & Cloud -->
 <img src="https://img.shields.io/badge/Node.js-1e1e2e?style=flat-square&logo=nodedotjs&logoColor=a6e3a1" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express.js-1e1e2e?style=flat-square&logo=express&logoColor=cdd6f4" alt="Express.js" />
-<img src="https://img.shields.io/badge/MongoDB_Atlas-1e1e2e?style=flat-square&logo=mongodb&logoColor=a6e3a1" alt="MongoDB Atlas" />
 <img src="https://img.shields.io/badge/SQL_%2F_Exasol-1e1e2e?style=flat-square&logo=postgresql&logoColor=cba6f7" alt="SQL / Exasol" />
-<img src="https://img.shields.io/badge/Vercel-1e1e2e?style=flat-square&logo=vercel&logoColor=cdd6f4" alt="Vercel" />
 <img src="https://img.shields.io/badge/Git-1e1e2e?style=flat-square&logo=git&logoColor=fab387" alt="Git" />
 
 <br /><br />
